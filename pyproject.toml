@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "offline-rag-mcp"
+version = "1.0.0"
+description = "100% Air-Gapped Citation-Verified SQLite FTS5 BM25 RAG Corpus Builder (PDF + UTF-8) & MCP 2025-11-25 Stdio Server with SHA-256 Document Provenance"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "ZeroPx Sovereign Systems", email = "commercial@zeropx.ai"}]
+dependencies = []
+
+[project.scripts]
+offline-rag-mcp = "offline_rag_mcp.server:main"
+offline-rag-build = "offline_rag_mcp.builder:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[project.urls]
+Homepage = "https://github.com/NixEngine/offline-rag-mcp"
+Repository = "https://github.com/NixEngine/offline-rag-mcp"
+Issues = "https://github.com/NixEngine/offline-rag-mcp/issues"

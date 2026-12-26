@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.nixengine/offline-rag-mcp",
+  "title": "ZeroPx Offline Citation-Verified RAG MCP Server",
+  "description": "Air-gapped SQLite FTS5 BM25 retrieval for PDF and Markdown corpora with exact page citations.",
+  "version": "1.0.0",
+  "websiteUrl": "https://github.com/NixEngine/offline-rag-mcp",
+  "repository": {
+    "url": "https://github.com/NixEngine/offline-rag-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "pypi",
+      "registryBaseUrl": "https://pypi.org",
+      "identifier": "offline-rag-mcp",
+      "version": "1.0.0",
+      "fileSha256": "70f161921f165150ac3b133db756a920e079360ffd6e5268918dc4d499275992",
+      "runtimeHint": "uvx",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
